@@ -16,8 +16,8 @@
 html{scroll-behavior:smooth;scroll-padding-top:110px}
 body{background:var(--bg);color:var(--ink);font:16px/1.7 'Manrope',system-ui,sans-serif;overflow-x:hidden}
 body::before,body::after{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none}
-body::before{background:radial-gradient(ellipse at 18% 24%,color-mix(in srgb,var(--vio) 38%,transparent),transparent 37%),radial-gradient(ellipse at 82% 30%,color-mix(in srgb,var(--acc) 28%,transparent),transparent 34%),radial-gradient(ellipse at 55% 82%,color-mix(in srgb,var(--teal) 18%,transparent),transparent 38%);opacity:.75;animation:aurora-drift 22s ease-in-out infinite alternate}
-body::after{background:radial-gradient(ellipse at 72% 68%,color-mix(in srgb,var(--vio) 26%,transparent),transparent 35%),radial-gradient(ellipse at 28% 72%,color-mix(in srgb,var(--acc) 22%,transparent),transparent 36%);opacity:.55;animation:aurora-flow 30s ease-in-out infinite alternate}
+body::before{background:radial-gradient(ellipse 30rem 24rem at 18% 24%,color-mix(in srgb,var(--vio) 46%,transparent),transparent 72%),radial-gradient(ellipse 26rem 22rem at 82% 30%,color-mix(in srgb,var(--acc) 36%,transparent),transparent 72%),radial-gradient(ellipse 32rem 25rem at 55% 82%,color-mix(in srgb,var(--teal) 18%,transparent),transparent 74%);opacity:.72;animation:aurora-drift 22s ease-in-out infinite alternate}
+body::after{background:radial-gradient(ellipse 22rem 24rem at 70% 70%,color-mix(in srgb,var(--vio) 34%,transparent),transparent 70%),radial-gradient(ellipse 24rem 20rem at 24% 72%,color-mix(in srgb,var(--acc) 28%,transparent),transparent 72%);opacity:.62;animation:aurora-flow 30s ease-in-out infinite alternate}
 @keyframes aurora-drift{from{transform:translate3d(-3%,-2%,0) rotate(-5deg) scale(1)}to{transform:translate3d(4%,3%,0) rotate(7deg) scale(1.08)}}
 @keyframes aurora-flow{from{transform:translate3d(4%,3%,0) rotate(7deg) scale(1.04)}to{transform:translate3d(-4%,-3%,0) rotate(-8deg) scale(.96)}}
 h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
