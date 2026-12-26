@@ -120,7 +120,7 @@ dialog div{display:flex;justify-content:flex-end;gap:8px;padding:10px}dialog .bt
 .pop{animation:ring 2.4s infinite}@keyframes ring{0%{box-shadow:0 0 0 0 var(--acc)}70%,100%{box-shadow:0 0 0 12px transparent}}
 header,footer>.w{background:linear-gradient(135deg,#ffffff24,#ffffff0a 45%,color-mix(in srgb,var(--vio) 18%,transparent));backdrop-filter:blur(26px) saturate(190%);-webkit-backdrop-filter:blur(26px) saturate(190%);border:1px solid transparent;box-shadow:inset 0 1px #ffffff55,inset 0 0 24px #ffffff0d,0 16px 45px #0009,0 0 32px color-mix(in srgb,var(--acc) 22%,transparent)}
 header::before,footer>.w::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:linear-gradient(110deg,var(--acc),#ffffff22 30%,var(--vio) 55%,#ffffff22 75%,var(--acc));background-size:250% 100%;animation:edge 7s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}@keyframes edge{to{background-position:250% 0}}
-header{transition:top .3s}header nav{padding:10px 12px 10px 26px}nav b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}header nav a{border-radius:99px}header nav a[aria-current]{background:var(--grad);color:var(--on);box-shadow:0 4px 18px color-mix(in srgb,var(--acc) 45%,transparent)}
+header{transition:top .3s}header nav{padding:10px 12px 10px 26px}nav b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}header nav b{background:none;color:#fff;-webkit-text-fill-color:#fff}header nav a{border-radius:99px;color:#fff}header nav a[aria-current]{background:var(--grad);color:#fff;box-shadow:0 4px 18px color-mix(in srgb,var(--acc) 45%,transparent)}
 footer{padding:100px 0 72px}footer>.w{position:relative;border-radius:44px;padding:40px 44px}footer b{font-size:1.7rem}footer>.w>div:nth-child(2){display:flex;flex-wrap:wrap;gap:6px}footer>.w>div:nth-child(2) a{border-radius:99px;border:1px solid var(--line);text-decoration:none;padding:9px 16px;transition:.25s}footer>.w>div:nth-child(2) a:hover{background:#ffffff1f;translate:0 -3px}
 @media(max-width:860px){header nav{padding-left:16px}footer>.w{border-radius:30px;padding:26px}}
 </style>
@@ -220,7 +220,7 @@ X=x*Math.cos(ay)+z*Math.sin(ay),Z=z*Math.cos(ay)-x*Math.sin(ay),Y=y*Math.cos(ax)
 if(!calm)requestAnimationFrame(draw)}
 addEventListener('resize',size);addEventListener('pointermove',e=>{mx=e.clientX/innerWidth;my=e.clientY/innerHeight});size();if(!calm)draw(0);
 // Colour themes
-const T={navy:'#7694bd',black:'#3a3d47',plum:'#9a86b5'},tb=document.createElement('div');tb.id='themes';
+const T={black:'#3a3d47'},tb=document.createElement('div');tb.id='themes';
 function theme(n){document.documentElement.dataset.t=n;[...tb.children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.n==n));try{localStorage.setItem('theme3',n)}catch{}if(calm)draw(0)}
 for(const n in T){const x=document.createElement('button');x.dataset.n=n;x.style.setProperty('--c',T[n]);x.setAttribute('aria-label',n+' theme');x.onclick=()=>theme(n);tb.append(x)}
 document.body.append(tb);let saved;try{saved=localStorage.getItem('theme3')}catch{}theme(T[saved]?saved:'black');
