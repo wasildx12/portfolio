@@ -7,6 +7,8 @@
 <meta name="description" content="Wasil Ahmer builds websites and web apps with WordPress, JavaScript and Python. See projects and get in touch.">
 <meta property="og:title" content="Wasil Ahmer | Web developer">
 <meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0e1a2b;--card:#16263c;--ink:#f1f0ec;--mute:#adb9c9;--line:#ffffff1c;--acc:#d3ad72;--teal:#93bfae;--vio:#7694bd;--deep:#24466b;--on:#111a26;--grad:linear-gradient(110deg,var(--vio),var(--teal) 50%,var(--acc))}
@@ -30,7 +32,7 @@ header{position:fixed;top:14px;left:50%;translate:-50%;width:min(1140px,100% - 2
 header nav{width:auto;margin:0;padding:8px 10px 8px 24px;flex-wrap:nowrap;gap:16px}
 nav{display:flex;justify-content:space-between;align-items:center}
 nav b{font:700 1rem 'Bricolage Grotesque',sans-serif;white-space:nowrap}
-nav div{display:flex;overflow-x:auto;scrollbar-width:none}
+nav div{display:flex;min-width:0;overflow-x:auto;scrollbar-width:none}
 nav a{text-decoration:none;padding:9px 14px;border-radius:99px;color:var(--mute);white-space:nowrap;font-weight:600;font-size:.92rem;transition:.25s}
 nav a:hover,nav a[aria-current]{background:#ffffff1f;color:var(--ink)}
 #bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--grad);transform:scaleX(0);transform-origin:left;z-index:9}
@@ -55,7 +57,7 @@ h1 span+span em{background:var(--grad);background-size:200%;-webkit-background-c
 section{padding:96px 0 0}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px}
 .cards article,.stats div,dl div,form,.p,.steps li,.act{background:linear-gradient(160deg,#ffffff14,#ffffff06);border:1px solid var(--line);border-radius:24px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.stats div{padding:18px;font-size:.85rem;color:var(--mute);line-height:1.4}.stats b{display:block;font:700 2.2rem 'Bricolage Grotesque',sans-serif;color:var(--teal);margin-bottom:6px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}.stats div{padding:18px;font-size:.85rem;color:var(--mute);line-height:1.4}.stats b{display:block;font:700 2.2rem 'Bricolage Grotesque',sans-serif;color:var(--teal);margin-bottom:6px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
 #objectives .cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
 .cards article{padding:30px;transition:border-color .3s,transform .3s}.cards article:hover{border-color:var(--vio);transform:translateY(-5px)}
@@ -118,14 +120,14 @@ dialog div{display:flex;justify-content:flex-end;gap:8px;padding:10px}dialog .bt
 .frame:not(.photo) .cov{display:none}
 .frame iframe{pointer-events:auto}.frame.photo iframe{display:none}
 .mode{left:auto;right:12px;background:#000c;color:#fff;border:1px solid #fff5}
-.btn.main{background-size:220% 100%;animation:flow 4s ease-in-out infinite alternate}@keyframes flow{to{background-position:100% 0}}
+.btn.main{background-size:220% 100%}
 .ripple{position:absolute;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff8;pointer-events:none;animation:rip .6s ease-out forwards}@keyframes rip{to{scale:14;opacity:0}}
-.pop{animation:ring 2.4s infinite}@keyframes ring{0%{box-shadow:0 0 0 0 var(--acc)}70%,100%{box-shadow:0 0 0 12px transparent}}
 header,footer>.w{background:linear-gradient(135deg,#ffffff24,#ffffff0a 45%,color-mix(in srgb,var(--vio) 18%,transparent));backdrop-filter:blur(26px) saturate(190%);-webkit-backdrop-filter:blur(26px) saturate(190%);border:1px solid transparent;box-shadow:inset 0 1px #ffffff55,inset 0 0 24px #ffffff0d,0 16px 45px #0009,0 0 32px color-mix(in srgb,var(--acc) 22%,transparent)}
 header::before,footer>.w::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:linear-gradient(110deg,var(--acc),#ffffff22 30%,var(--vio) 55%,#ffffff22 75%,var(--acc));background-size:250% 100%;animation:edge 7s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}@keyframes edge{to{background-position:250% 0}}
 header{transition:top .3s}header nav{padding:10px 12px 10px 26px}nav b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}header nav b{background:none;color:#fff;-webkit-text-fill-color:#fff}header nav a{border-radius:99px;color:#fff}header nav a[aria-current]{background:var(--grad);color:#fff;box-shadow:0 4px 18px color-mix(in srgb,var(--acc) 45%,transparent)}
 footer{padding:100px 0 72px}footer>.w{position:relative;border-radius:44px;padding:40px 44px}footer b{font-size:1.7rem}footer>.w>div:nth-child(2){display:flex;flex-wrap:wrap;gap:6px}footer>.w>div:nth-child(2) a{border-radius:99px;border:1px solid var(--line);text-decoration:none;padding:9px 16px;transition:.25s}footer>.w>div:nth-child(2) a:hover{background:#ffffff1f;translate:0 -3px}
 @media(max-width:860px){header nav{padding-left:16px}footer>.w{border-radius:30px;padding:26px}}
+@media(max-width:380px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -139,7 +141,7 @@ document.addEventListener('securitypolicyviolation',e=>{if(!/frame|child/.test(e
 <h1 aria-label="Wasil Ahmer"><span><em>Wasil</em></span><span><em>Ahmer</em></span></h1>
 <p class="lead">Web developer. I build <span id="word">business websites</span> that are clear, fast and easy to use.</p>
 <a class="btn main" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a>
-</div><div class="stack"><div class="box a"><div class="dots"><i></i><i></i><i></i>North7 Construction</div><div class="frame"><div class="cov n7"><b>NORTH7 Construction</b><strong>Building excellence. Creating lasting value.</strong><small>Residential and commercial builders in Ontario</small><div class="st"><span><em>15+</em>years</span><span><em>120+</em>projects</span></div><div class="sky"><i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:70%"></i><i style="height:48%"></i></div></div><iframe src="https://north7construction.com/" title="Live website of North7 Construction" tabindex="-1" sandbox="allow-scripts allow-same-origin"></iframe><button type="button" class="pop" data-u="https://north7construction.com/">Expand</button></div><a href="https://north7construction.com/">Visit North7 Construction</a></div><div class="box b"><div class="dots"><i></i><i></i><i></i>GM Lakhani Towers</div><div class="frame"><div class="cov gm"><b>GM Lakhani Towers</b><strong>Building spaces. Creating futures.</strong><small>Residential and commercial development in Karachi</small><div class="st"><span><em>B+G+13</em>floors</span><span><em>2–4</em>bed homes</span></div><div class="sky"><i style="height:92%"></i><i style="height:92%"></i></div></div><iframe src="https://rare-papayawhip-eagle-12.hostingersite.com/" title="Live website of GM Lakhani Towers" tabindex="-1" sandbox="allow-scripts allow-same-origin"></iframe><button type="button" class="pop" data-u="https://rare-papayawhip-eagle-12.hostingersite.com/">Expand</button></div><a href="https://rare-papayawhip-eagle-12.hostingersite.com/">Visit GM Lakhani Towers</a></div></div></div></div>
+</div><div class="stack"><div class="box a"><div class="dots"><i></i><i></i><i></i>North7 Construction</div><div class="frame"><div class="cov n7"><b>NORTH7 Construction</b><strong>Building excellence. Creating lasting value.</strong><small>Residential and commercial builders in Ontario</small><div class="st"><span><em>15+</em>years</span><span><em>120+</em>projects</span></div><div class="sky"><i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:70%"></i><i style="height:48%"></i></div></div><iframe data-src="https://north7construction.com/" title="Live website of North7 Construction" tabindex="-1" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><button type="button" class="pop" data-u="https://north7construction.com/">Expand</button></div><a href="https://north7construction.com/">Visit North7 Construction</a></div><div class="box b"><div class="dots"><i></i><i></i><i></i>GM Lakhani Towers</div><div class="frame"><div class="cov gm"><b>GM Lakhani Towers</b><strong>Building spaces. Creating futures.</strong><small>Residential and commercial development in Karachi</small><div class="st"><span><em>B+G+13</em>floors</span><span><em>2–4</em>bed homes</span></div><div class="sky"><i style="height:92%"></i><i style="height:92%"></i></div></div><iframe data-src="https://rare-papayawhip-eagle-12.hostingersite.com/" title="Live website of GM Lakhani Towers" tabindex="-1" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><button type="button" class="pop" data-u="https://rare-papayawhip-eagle-12.hostingersite.com/">Expand</button></div><a href="https://rare-papayawhip-eagle-12.hostingersite.com/">Visit GM Lakhani Towers</a></div></div></div></div>
 <div class="mq" aria-hidden="true"><div></div></div>
 <section id="about"><div class="w two"><h2>About me</h2><div><p>My public work covers WordPress and Elementor sites for real estate and construction, plus practical web apps for AI learning, bus booking and business workflows.</p><div class="stats"><div><b data-n="6">6</b>featured projects</div><div><b data-n="10">10</b>public repositories</div><div><b data-n="32">32</b>contributions this year</div></div></div></div></section>
 <section id="objectives"><div class="w"><h2>My objectives</h2><div class="cards">
@@ -184,7 +186,7 @@ const P=[
 ['AI Study Assistant','ai-assistant','Apps','TypeScript, React, AI','Turn chapters into notes, quizzes and flashcards, with an AI tutor that remembers uploaded files.','big','https://ai-assistant-eight-ashen.vercel.app/'],
 ['Aura Luxe','aura-luxe','Websites','HTML, CSS, JavaScript','A storefront concept for curated objects, with a floating animated background.','big','https://auraluxen.netlify.app/']];
 const $=s=>document.querySelector(s),grid=$('.grid'),bar=$('.filters');
-function show(c){grid.innerHTML=P.filter(p=>c=='All'||p[2]==c).map(p=>`<article class="p ${p[5]}">${p[6]?`<div class="frame">${p[6].includes('north7')?COV[0]:p[6].includes('hostingersite')?COV[1]:''}<iframe src="${p[6]}" title="Live website of ${p[0]}" tabindex="-1" sandbox="allow-scripts allow-same-origin"></iframe><button type="button" class="pop" data-u="${p[6]}">Expand</button><a class="btn main" href="${p[6]}">Visit live site</a></div>`:`<div class="art" aria-hidden="true">${p[3].split(",")[0]}</div>`}<div><h3>${p[0]}</h3><small>${p[3]}</small><p>${p[4]}</p><nav><a href="https://github.com/wasildx12/${p[1]}">View code</a>${p[6]?`<a href="${p[6]}">Visit live site</a>`:''}</nav></div></article>`).join('');
+function show(c){grid.innerHTML=P.filter(p=>c=='All'||p[2]==c).map(p=>`<article class="p ${p[5]}">${p[6]?`<div class="frame">${p[6].includes('north7')?COV[0]:p[6].includes('hostingersite')?COV[1]:''}<iframe data-src="${p[6]}" title="Live website of ${p[0]}" tabindex="-1" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><button type="button" class="pop" data-u="${p[6]}">Expand</button><a class="btn main" href="${p[6]}">Visit live site</a></div>`:`<div class="art" aria-hidden="true">${p[3].split(",")[0]}</div>`}<div><h3>${p[0]}</h3><small>${p[3]}</small><p>${p[4]}</p><nav><a href="https://github.com/wasildx12/${p[1]}">View code</a>${p[6]?`<a href="${p[6]}">Visit live site</a>`:''}</nav></div></article>`).join('');
 [...bar.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==c))}
 const morph=f=>document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(f):f();
 ['All','Websites','Apps'].forEach(c=>{const b=document.createElement('button');b.className='btn';b.textContent=c;b.onclick=()=>morph(()=>show(c));bar.append(b)});show('All');
@@ -212,20 +214,25 @@ if(!calm)setInterval(()=>{const w=$('#word');w.classList.add('out');setTimeout((
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const t=x.target;t.classList.add('in');io.unobserve(t);
 if(t.matches('.stats')&&!calm)t.querySelectorAll('b').forEach(b=>{const n=+b.dataset.n,t0=performance.now();(function f(now){const k=Math.min(1,Math.max(0,(now-t0)/1200));b.textContent=Math.round(n*k);if(k<1)requestAnimationFrame(f)})(t0)})}),{threshold:.15});
 document.querySelectorAll('h2,.cards article,.stats,.steps,dl div,.act,form,.scroll,details').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
-addEventListener('scroll',()=>$('#bar').style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`,{passive:true});
+let scrollFrame=0;
+addEventListener('scroll',()=>{if(scrollFrame)return;scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;const max=document.documentElement.scrollHeight-innerHeight;$('#bar').style.transform=`scaleX(${max>0?scrollY/max:0})`})},{passive:true});
 // Hero: rotating 3D knot that follows the pointer
-const c=$('#bg'),g=c.getContext('2d');let W,H,mx=.5,my=.5,sx=.5,sy=.5;
-const size=()=>{W=c.width=c.clientWidth;H=c.height=c.clientHeight;if(calm)draw(0)};
-function draw(t){sx+=(mx-sx)*.04;sy+=(my-sy)*.04;g.clearRect(0,0,W,H);const s=getComputedStyle(document.documentElement),col=['--vio','--teal','--acc'].map(v=>s.getPropertyValue(v));
-const R=Math.min(W,H)*.2,cx=W*(W<860?.5:.52),cy=H*.5,ay=t/4200+(sx-.5)*1.4,ax=.5+(sy-.5)*1.2;
-for(let j=0;j<9;j++){g.beginPath();g.strokeStyle=col[j%3];g.lineWidth=1.3;g.globalAlpha=.3+j%3*.15;
-for(let i=0;i<=240;i++){const u=i/240*Math.PI*2,o=j/9*Math.PI*2+t/1800,r=2+Math.cos(3*u)+.28*Math.cos(o),x=r*Math.cos(2*u),y=r*Math.sin(2*u),z=Math.sin(3*u)+.28*Math.sin(o),
-X=x*Math.cos(ay)+z*Math.sin(ay),Z=z*Math.cos(ay)-x*Math.sin(ay),Y=y*Math.cos(ax)-Z*Math.sin(ax),D=y*Math.sin(ax)+Z*Math.cos(ax),k=R*7/(7+D);i?g.lineTo(cx+X*k,cy+Y*k):g.moveTo(cx+X*k,cy+Y*k)}g.stroke()}
-if(!calm)requestAnimationFrame(draw)}
-addEventListener('resize',size);addEventListener('pointermove',e=>{mx=e.clientX/innerWidth;my=e.clientY/innerHeight});size();if(!calm)draw(0);
+const c=$('#bg'),g=c.getContext('2d');let W,H,mx=.5,my=.5,sx=.5,sy=.5,heroVisible=false,motionActive=false,frame=0,col=[];
+const compactMotion=matchMedia('(max-width: 860px), (pointer: coarse)');
+const size=()=>{W=c.width=c.clientWidth;H=c.height=c.clientHeight;if(!motionActive)render(0)};
+function render(t){if(!W||!H)return;sx+=(mx-sx)*.04;sy+=(my-sy)*.04;g.clearRect(0,0,W,H);
+const R=Math.min(W,H)*.2,cx=W*(W<860?.5:.52),cy=H*.5,ay=t/4200+(sx-.5)*1.4,ax=.5+(sy-.5)*1.2,rings=compactMotion.matches?6:9,segments=compactMotion.matches?120:240;
+for(let j=0;j<rings;j++){g.beginPath();g.strokeStyle=col[j%3];g.lineWidth=1.3;g.globalAlpha=.3+j%3*.15;
+for(let i=0;i<=segments;i++){const u=i/segments*Math.PI*2,o=j/rings*Math.PI*2+t/1800,r=2+Math.cos(3*u)+.28*Math.cos(o),x=r*Math.cos(2*u),y=r*Math.sin(2*u),z=Math.sin(3*u)+.28*Math.sin(o),
+X=x*Math.cos(ay)+z*Math.sin(ay),Z=z*Math.cos(ay)-x*Math.sin(ay),Y=y*Math.cos(ax)-Z*Math.sin(ax),D=y*Math.sin(ax)+Z*Math.cos(ax),k=R*7/(7+D);i?g.lineTo(cx+X*k,cy+Y*k):g.moveTo(cx+X*k,cy+Y*k)}g.stroke()}}
+function draw(t){if(!motionActive||document.hidden)return;render(t);frame=requestAnimationFrame(draw)}
+function syncMotion(){const active=heroVisible&&!document.hidden&&!calm;if(active===motionActive)return;motionActive=active;if(frame)cancelAnimationFrame(frame);frame=0;if(active)frame=requestAnimationFrame(draw);else render(0)}
+function updatePalette(){const s=getComputedStyle(document.documentElement);col=['--vio','--teal','--acc'].map(v=>s.getPropertyValue(v));if(!motionActive)render(0)}
+const heroObserver=new IntersectionObserver(es=>{heroVisible=es[0].isIntersecting;syncMotion()});heroObserver.observe(c);
+document.addEventListener('visibilitychange',syncMotion);addEventListener('resize',size);addEventListener('pointermove',e=>{mx=e.clientX/innerWidth;my=e.clientY/innerHeight});size();updatePalette();
 // Colour themes
 const T={black:'#3a3d47'},tb=document.createElement('div');tb.id='themes';
-function theme(n){document.documentElement.dataset.t=n;[...tb.children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.n==n));try{localStorage.setItem('theme3',n)}catch{}if(calm)draw(0)}
+function theme(n){document.documentElement.dataset.t=n;updatePalette();[...tb.children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.n==n));try{localStorage.setItem('theme3',n)}catch{}}
 for(const n in T){const x=document.createElement('button');x.dataset.n=n;x.style.setProperty('--c',T[n]);x.setAttribute('aria-label',n+' theme');x.onclick=()=>theme(n);tb.append(x)}
 document.body.append(tb);let saved;try{saved=localStorage.getItem('theme3')}catch{}theme(T[saved]?saved:'black');
 if(calm)document.querySelectorAll('.flow').forEach(s=>s.pauseAnimations());
@@ -233,7 +240,8 @@ if(calm)document.querySelectorAll('.flow').forEach(s=>s.pauseAnimations());
 <dialog id="live" aria-label="Live website"><div><a class="btn" target="_blank" rel="noopener">Open in new tab</a><button type="button" class="btn main">Close</button></div><iframe title="Live website" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe></dialog>
 <script>
 // Photo view if the browser blocks a live embed, plus a manual switch
-function addModes(){document.querySelectorAll('.frame').forEach(f=>{if(f.querySelector('.mode'))return;const b=document.createElement('button');b.type='button';b.className='pop mode';const set=v=>{f.classList.toggle('photo',v);b.textContent=v?'Show live site':'Show photo'};b.onclick=()=>set(!f.classList.contains('photo'));set(f.dataset.blocked=='1');f.append(b)})}
+const previewObserver=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const f=e.target,u=f.dataset.src;if(u){f.src=u;delete f.dataset.src}previewObserver.unobserve(f)}),{rootMargin:'200px'});
+function addModes(){document.querySelectorAll('.frame').forEach(f=>{if(!f.querySelector('.mode')){const b=document.createElement('button');b.type='button';b.className='pop mode';const set=v=>{f.classList.toggle('photo',v);b.textContent=v?'Show live site':'Show photo'};b.onclick=()=>set(!f.classList.contains('photo'));set(f.dataset.blocked=='1');f.append(b)}});document.querySelectorAll('.frame iframe[data-src]').forEach(f=>previewObserver.observe(f))}
 addModes();new MutationObserver(addModes).observe(document.querySelector('.grid'),{childList:true});
 document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.pop');if(!b)return;const r=b.getBoundingClientRect(),s=document.createElement('span');s.className='ripple';s.style.left=e.clientX-r.left+'px';s.style.top=e.clientY-r.top+'px';b.append(s);setTimeout(()=>s.remove(),600)});
 const dl=document.getElementById('live'),df=dl.querySelector('iframe');
